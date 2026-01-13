@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.local
+session.json
+*.session
+dist/
+.DS_Store
